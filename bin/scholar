@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Portable launcher for the scholar CLI.
+# Resolves scholar_cli.py relative to this script, so you can symlink or copy
+# this file onto your PATH (e.g. ~/bin/scholar) and it will still find the CLI.
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec python3 "$here/scholar_cli.py" "$@"

@@ -22,14 +22,20 @@ fabricated.
 Requires Python 3.8+. No third-party dependencies for core commands.
 
 ```bash
-# Put the CLI somewhere on your PATH via a small shim, e.g. ~/bin/scholar:
-#   #!/usr/bin/env bash
-#   exec python3 /path/to/scholar_cli.py "$@"
-# chmod +x ~/bin/scholar
+# A portable launcher is included at bin/scholar — put it on your PATH:
+ln -s "$PWD/bin/scholar" ~/bin/scholar     # or copy it
+chmod +x bin/scholar
+scholar search "Frantz Fanon"
 
-# Or just call it directly:
+# Or just call the script directly:
 python3 scholar_cli.py search "Frantz Fanon"
 ```
+
+### Use as a Claude skill
+
+[`SKILL.md`](SKILL.md) is the skill definition for the Claude "google-scholar"
+skill. Point your skill loader at this repo (with `scholar` on PATH) to use the
+commands below from an agent.
 
 Optional: PDF text extraction (for reading downloaded papers) uses `pypdf`:
 
