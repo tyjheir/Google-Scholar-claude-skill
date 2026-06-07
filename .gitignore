@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Downloaded PDFs (open-access papers are not redistributed here)
+scholar-pdfs/
+fanon-papers/
+*.pdf
+
+# Local auth / config
+.google-scholar/
+
+# OS
+Thumbs.db
+.DS_Store
